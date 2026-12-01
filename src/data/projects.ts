@@ -11,7 +11,7 @@ export interface Project {
 	year: string;
 	paragraphs: string[];
 	tags: string[];
-	media: {
+	media?: {
 		video: string;
 		poster: string;
 		alt: string;
@@ -20,6 +20,18 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+	{
+		id: 'booking-calendar',
+		title: 'Music Hall Booking Calendar',
+		context: 'University team project, graded 72.5%',
+		year: '2024-25',
+		paragraphs: [
+			'A desktop booking app our team built for a music hall brief. I built the weekly calendar screen, which shows the week\'s confirmed bookings from a MySQL database, with buttons to move between weeks and refresh.',
+			'The app connected to other teams\' box office and operations systems. It ran against the university database, so I can\'t show it running.',
+		],
+		tags: ['Java', 'JavaFX', 'MySQL', 'Team project'],
+		links: [],
+	},
 	{
 		id: 'voxel-dungeon',
 		title: 'Destructible Voxel Dungeon',
@@ -44,7 +56,7 @@ export const projects: Project[] = [
 		year: '2026',
 		paragraphs: [
 			'A small 2D game engine in C++20 and Vulkan, which I built to learn how renderers and game loops work. Sprites that share a texture go out in one draw call, and the game runs on a fixed 60 Hz loop. It also has AABB collision, tilemaps, particles, text and audio.',
-			'Jumper, a small platformer, tests it, and I\'m using Moss for my GitHub Game Off entry in November. I\'ll put the code on GitHub when it\'s finished.',
+			'Jumper, a small platformer, tests it. I\'ll put the code on GitHub when it\'s finished.',
 		],
 		tags: ['C++20', 'Vulkan', 'SDL3', 'Slang', 'Engine architecture'],
 		media: {

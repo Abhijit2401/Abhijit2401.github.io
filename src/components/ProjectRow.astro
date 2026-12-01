@@ -12,16 +12,20 @@ const { title, context, year, paragraphs, tags, media, links } = project;
 <article class="project" id={project.id}>
 	<h3>{title}</h3>
 	<p class="meta">{context} · {year}</p>
-	<video
-		class="clip"
-		src={media.video}
-		poster={media.poster}
-		aria-label={media.alt}
-		muted
-		loop
-		playsinline
-		preload="none"
-	></video>
+	{
+		media && (
+			<video
+				class="clip"
+				src={media.video}
+				poster={media.poster}
+				aria-label={media.alt}
+				muted
+				loop
+				playsinline
+				preload="none"
+			/>
+		)
+	}
 	{paragraphs.map((p) => <p>{p}</p>)}
 	<p class="tags">{tags.join(' · ')}</p>
 	{
